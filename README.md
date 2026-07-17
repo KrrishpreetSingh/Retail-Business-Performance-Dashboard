@@ -11,10 +11,10 @@ Built an interactive Power BI dashboard to analyze 51,290 retail transactions ac
 
 ## Tech Stack
 
-- Power BI
-- DAX
+- Power BI Desktop
 - Power Query
-- Excel
+- DAX (Data Analysis Expressions)
+- Microsoft Excel (Data Source)
 
 ## KPIs
 
@@ -27,12 +27,12 @@ Built an interactive Power BI dashboard to analyze 51,290 retail transactions ac
 ## Dashboard Features
 
 - Executive KPI Cards
-- Interactive Filters (Category, Region, Year)
-- Sales & Profit Analysis by Product Category
+- Interactive Slicers (Category, Region, Year)
+- Year-over-Year Sales Trend Analysis
+- Product Category Performance Analysis
 - Regional Profitability Analysis
 - Customer Segment Contribution
-- Yearly Sales Trend
-- Executive Summary
+- Executive Summary with Business Insights
 
 ## DAX Measures
 
